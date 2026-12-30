@@ -1,0 +1,6 @@
+{
+  "name": "Le taux d'évolution — Bac Pro MCV & Tertiaire",
+  "description": "Application pédagogique interactive pour apprendre à calculer, analyser et commenter le taux d'évolution dans des situations professionnelles (Bac Pro MCV, commerce, vente et tertiaire).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
